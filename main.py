@@ -65,6 +65,19 @@ def zad9():
         suma2 += 1.0 / i
     print(suma1)
     print(suma2)
+    #zaczynając sumowanie od dużych wartości do mniejszych dostajemy większy błąd
+
+def f(x):
+    return np.sqrt(x**2 + 1) - 1
+
+def g(x):
+    return (x**2) / (np.sqrt(x**2 + 1) + 1)
+
+def zad10():
+    print(g(8 ** (-1)), " ", f(8 ** (-1)))
+    print(g(8 ** (-2)), " ", f(8 ** (-2)))
+    print(g(8 ** (-3)), " ", f(8 ** (-3)))
+    print(g(8 ** (-4)), " ", f(8 ** (-4)))
 
 if __name__ == '__main__':
-    zad9()
+    zad10()
